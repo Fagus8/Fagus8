@@ -1,6 +1,6 @@
 # Hi, I'm Lasha Metreveli 👋
 
-**Front-End Developer from Georgia** · ლაშა მეტრეველი — Front-End დეველოპერი საქართველოდან
+**Full-Stack Developer from Georgia** · ლაშა მეტრეველი — Full-Stack დეველოპერი საქართველოდან
 
 I build clean, responsive and accessible web interfaces with **Angular**, **React**, **Next.js** and **TypeScript**.
 Currently studying Software Development at Skillwill.
